@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "release": "1.4",
+  "title_id": "CUSA07878",
+  "pak_sha256": "252f638d2ded6d6e879ff67e09bde1a9e602c30b333f5c3d270d65a567d0ae01",
+  "zip_sha256": "2f4e587ce602564bf7dd0526585a176a972c11cb6590e954755770b16a25db43",
+  "files": [
+    {
+      "source": "eboot.bin",
+      "destination": "pkg",
+      "target": "eboot.bin"
+    },
+    {
+      "source": "ue4commandline.txt",
+      "destination": "pkg",
+      "target": "ue4commandline.txt"
+    }
+  ],
+  "folders": [
+    {
+      "source": "nesroms/",
+      "destination": "pkg",
+      "target": "summercamp/content/nesroms/"
+    }
+  ],
+  "ignore": [
+    "Manifest_NonUFSFiles_PS4.txt",
+    "sce_discmap.plt",
+    "title.json"
+  ]
+}
