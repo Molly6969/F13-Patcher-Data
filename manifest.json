@@ -14,6 +14,11 @@
       "source": "ue4commandline.txt",
       "destination": "pkg",
       "target": "ue4commandline.txt"
+    },
+    {
+      "source": "SummerCamp-PS4.pak",
+      "destination": "pkg",
+      "target": "SummerCamp/Content/Paks/SummerCamp-PS4.pak"
     }
   ],
   "folders": [
