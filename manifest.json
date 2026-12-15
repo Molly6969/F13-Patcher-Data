@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "release": "1.4",
+  "release": "1.5.2",
   "title_id": "CUSA07878",
-  "pak_sha256": "252f638d2ded6d6e879ff67e09bde1a9e602c30b333f5c3d270d65a567d0ae01",
-  "zip_sha256": "2f4e587ce602564bf7dd0526585a176a972c11cb6590e954755770b16a25db43",
+  "pak_sha256": "4973a53185b3942018efe3c0a682fa1ee6b1b4842c3dadb0419476ddc5abb7e5",
+  "zip_sha256": "c7124280ee8dd68a74e97eec877aa6580c866101b5a39c80f413a7cc71c4a100",
   "files": [
     {
       "source": "eboot.bin",
@@ -19,8 +19,13 @@
   "folders": [
     {
       "source": "nesroms/",
-      "destination": "pkg",
-      "target": "summercamp/content/nesroms/"
+      "target": "summercamp/content/nesroms/",
+      "destination": "pkg"
+    },
+    {
+      "source": "sandbox/",
+      "target": "summercamp/content/icons/sandbox/",
+      "destination": "pkg"
     }
   ],
   "ignore": [
