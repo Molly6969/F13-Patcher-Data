@@ -3,7 +3,7 @@
   "min_patcher_version": "0.2.7",
   "manifest_url": "https://raw.githubusercontent.com/Molly6969/F13-Patcher-Data/refs/heads/main/manifest.json",
   "manifest_sha256": "3013f01a71ea50b60d3e943515dc3cfe4ba3d7a6b4ac37592e8951af77677da8",
-  "pak_sha256": "4973a53185b3942018efe3c0a682fa1ee6b1b4842c3dadb0419476ddc5abb7e5",
+  "pak_sha256": "4973A53185B3942018EFE3C0A682FA1EE6B1B4842C3DADB0419476DDC5ABB7E5",
   "zip_sha256": "c7124280ee8dd68a74e97eec877aa6580c866101b5a39c80f413a7cc71c4a100",
   "pak_url": "https://archive.org/download/summercamp-ps4_202612/summercamp-ps4.pak",
   "zip_url": "https://archive.org/download/image-0_20261203/Image0.zip",
